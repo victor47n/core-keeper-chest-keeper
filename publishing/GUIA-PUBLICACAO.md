@@ -33,6 +33,7 @@ Antes de testar a versão publicada, apague `StreamingAssets\Mods\ChestKeeper` p
    .\tools\upload-steam.ps1 -UploaderDir "C:\dev\core-keeper-mod\PugModUploader"
    ```
 3. Aparece `SUCCESS_FILE_ID:<número>`. Troque `"FileId": 0` por esse número no `upload-config.json` (sem isso o próximo envio cria outro item).
+   > Já enviado em 07/12/2026: item **3852471551** (Private), gravado no config. Página: https://steamcommunity.com/sharedfiles/filedetails/?id=3852471551
 4. Abra a página do item, aceite o acordo do Workshop se pedir, inscreva-se e teste.
 5. Funcionando: `"Visibility": "Public"` e envie de novo.
 

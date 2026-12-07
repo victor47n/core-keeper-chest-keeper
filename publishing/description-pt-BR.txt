@@ -1,0 +1,38 @@
+As estações de criação pegam materiais de baús mais longe, e a tecla de guardar rápido (Q) também alcança mais longe. Monte um grande depósito e crie itens de qualquer lugar perto dele.
+
+[h2]Recursos[/h2]
+[list]
+[*][b]Alcance de criação:[/b] as estações usam baús a até 25 blocos (no jogo: 10), configurável de 10 a 100.
+[*][b]Escolha de baús mais esperta:[/b] o jogo só usa os 20 baús mais próximos, não importa o que tenham dentro. O Chest Keeper olha todos os baús no alcance e usa primeiro os que têm materiais das receitas da estação, então um baú com o material que falta nunca fica de fora porque baús mais perto encheram a lista.
+[*][b]Veja quais baús são usados:[/b] com o menu de uma estação aberto, uma pequena gema aparece sobre cada baú que ela usa. Dourada = tem materiais para esta estação.
+[*][b]Guardar rápido (Q):[/b] alcança baús a até 25 blocos, com a animação de item voando do próprio jogo. Mesmas regras do jogo: só guarda em baús que já têm aquele item, espaços travados ficam, só o que couber.
+[*]Funciona ao criar itens, cozinhar (livro de receitas), na forja de aprimoramento, ao consertar e ao reforçar.
+[*]Configurações no jogo: [i]Opções > Interface > Chest Keeper[/i].
+[/list]
+
+[h2]Quem precisa do mod[/h2]
+[list]
+[*][b]O host ou servidor dedicado[/b] precisa: a criação e o guardar rápido acontecem nele, com as configurações do host.
+[*][b]Quem entra no mundo[/b] também deve instalar, para os menus de criação mostrarem os materiais dos baús longe. Sem o mod, a criação funciona com o alcance do host, mas os menus só contam baús a até 10 blocos.
+[/list]
+
+[h2]Configuração[/h2]
+Use [i]Opções > Interface > Chest Keeper[/i] no jogo. As mesmas configurações ficam em arquivos em [i]mods/ChestKeeper/[/i], na pasta de saves do Core Keeper, um por configuração ([i]cfg-<configuração>.json[/i], edite [i]"value"[/i]):
+[list]
+[*][i]radiusInTiles[/i] (padrão 25): alcance de criação em blocos.
+[*][i]maxChests[/i] (padrão 100): quantos baús uma estação pode usar.
+[*][i]quickStackRadiusInTiles[/i] (padrão 25): alcance do Q em blocos.
+[*][i]quickStackMaxChests[/i] (padrão 200): quantos baús o Q pode usar.
+[*][i]highlightChests[/i] (padrão true): marcadores sobre os baús em uso.
+[*][i]debugLogging[/i] (padrão false): detalhes no Player.log.
+[/list]
+O jogo só simula a área perto dos jogadores: baús longe de todos podem não contar, seja qual for o alcance.
+
+[h2]Como é feito[/h2]
+Só scripts: sem Harmony, sem AssetBundle, e o Burst continua ligado. O jogo compila o mod ao carregar, e o mod chama o código público de criação e inventário do próprio jogo com uma lista maior de baús. Código-fonte (MIT): https://github.com/victor47n/core-keeper-chest-keeper
+
+[h2]Compatibilidade[/h2]
+[list]
+[*]Não use junto com outros mods de alcance de criação (Extended Chest Range & Quick Stack, Higher Crafting distance, Extended Crafting Range, CraftingRangePlus).
+[*]Depois de uma atualização do jogo, confira se o mod lista a nova versão antes de relatar problemas.
+[/list]

@@ -29,6 +29,18 @@ Push-Location $UploaderDir
 try {
     & $uploader $tempConfig
     if ($LASTEXITCODE -ne 0) { throw "Upload failed (exit code $LASTEXITCODE)" }
+
+    # The uploader cannot set the Change Notes: send publishing/change-note.txt with the Steam API tool.
+    $note = Join-Path $repo 'publishing\change-note.txt'
+    $tool = Join-Path $repo '..\tools\SteamWorkshopTranslate'
+    if ([int64]$config.FileId -eq 0) {
+        Write-Host 'New item: put SUCCESS_FILE_ID in upload-config.json, then send the change note (see CLAUDE.md).'
+    }
+    elseif ((Test-Path $note) -and (Test-Path $tool)) {
+        dotnet run --project $tool -- $config.FileId note $note
+        if ($LASTEXITCODE -ne 0) { throw "Change note failed (exit code $LASTEXITCODE)" }
+    }
+    else { Write-Warning 'No publishing\change-note.txt: the item has no change note for this update.' }
 }
 finally {
     Pop-Location

@@ -1,0 +1,22 @@
+[b]1.2[/b] (Core Keeper 1.3.1) - first public release as Chest Keeper
+
+[b]New:[/b]
+[list]
+[*]Renamed from Crafting Range to Chest Keeper. The config folder is now [i]mods/ChestKeeper/[/i].
+[*]While a crafting station's menu is open, a small gem marks each chest it uses: gold = holds materials for this station, blue-gray = in range.
+[*]Settings menu in the game: Options > Interface > Chest Keeper.
+[/list]
+
+[b]Changed:[/b]
+[list]
+[*]Crafting stations look at every chest in range and use the chests holding materials for their recipes first, then the closest others. A chest with the missing material is no longer skipped because closer chests filled the list.
+[*]Default chest limit for crafting raised to 100. Quick stack (Q) reaches up to 200 chests.
+[*]Menus recompute the chest list at most twice a second instead of every frame.
+[/list]
+
+[b]Fixed:[/b]
+[list]
+[*]Settings were ignored: each setting now has its own file.
+[/list]
+
+[b]Unchanged:[/b] crafting and quick stack reach chests up to 25 tiles away (the game's own limit is 10), and the mod is still only needed by the player who wants the longer range.

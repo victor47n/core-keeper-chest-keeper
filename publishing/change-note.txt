@@ -19,4 +19,6 @@
 [*]Settings were ignored: each setting now has its own file.
 [/list]
 
+[b]Workshop page:[/b] the options are now listed with the names shown in the game menu (English and Portuguese), with the file setting in parentheses.
+
 [b]Unchanged:[/b] crafting and quick stack reach chests up to 25 tiles away (the game's own limit is 10), and the mod is still only needed by the player who wants the longer range.

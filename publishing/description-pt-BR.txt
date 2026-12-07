@@ -17,14 +17,16 @@ Monte um depósito grande e crie itens de qualquer lugar perto dele. As bancadas
 [/list]
 
 [h2]Configuração[/h2]
-O jeito mais fácil é pelo jogo, em [i]Opções > Interface > Chest Keeper[/i]. Se preferir, cada opção também é um arquivo na pasta [i]mods/ChestKeeper/[/i], dentro da pasta de saves do Core Keeper ([i]cfg-<opção>.json[/i]; altere o campo [i]"value"[/i]):
+O jeito mais fácil é pelo jogo, em [i]Opções > Interface > Chest Keeper[/i]. Se preferir, cada opção também é um arquivo na pasta [i]mods/ChestKeeper/[/i], dentro da pasta de saves do Core Keeper ([i]cfg-<opção>.json[/i]; altere o campo [i]"value"[/i]).
+
+Abaixo, cada opção aparece com o nome que ela tem no menu do jogo e, entre parênteses, o nome no arquivo:
 [list]
-[*][i]radiusInTiles[/i] (padrão 25): até quantos blocos a bancada procura baús.
-[*][i]maxChests[/i] (padrão 100): quantos baús uma bancada pode usar.
-[*][i]quickStackRadiusInTiles[/i] (padrão 25): até quantos blocos a tecla Q procura baús.
-[*][i]quickStackMaxChests[/i] (padrão 200): quantos baús a tecla Q pode usar.
-[*][i]highlightChests[/i] (padrão true): mostra as gemas em cima dos baús usados.
-[*][i]debugLogging[/i] (padrão false): grava detalhes no Player.log, para investigar problemas.
+[*][b]Alcance da criação[/b] ([i]radiusInTiles[/i], padrão 25): até quantos blocos a bancada procura baús.
+[*][b]Baús na criação[/b] ([i]maxChests[/i], padrão 100): quantos baús uma bancada pode usar.
+[*][b]Marcar baús em uso[/b] ([i]highlightChests[/i], padrão ligado): mostra as gemas em cima dos baús usados.
+[*][b]Alcance do guardar rápido (Q)[/b] ([i]quickStackRadiusInTiles[/i], padrão 25): até quantos blocos a tecla Q procura baús.
+[*][b]Baús no guardar rápido (Q)[/b] ([i]quickStackMaxChests[/i], padrão 200): quantos baús a tecla Q pode usar.
+[*][i]debugLogging[/i] (padrão false, só no arquivo): grava detalhes no Player.log, para investigar problemas.
 [/list]
 Atenção: o jogo só mantém ativa a área perto dos jogadores. Baús muito longe de todo mundo podem não ser usados, mesmo dentro do alcance.
 

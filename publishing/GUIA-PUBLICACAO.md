@@ -37,6 +37,12 @@ Antes de testar a versão publicada, apague `StreamingAssets\Mods\ChestKeeper` p
 4. Abra a página do item, aceite o acordo do Workshop se pedir, inscreva-se e teste.
 5. Funcionando: `"Visibility": "Public"` e envie de novo.
 
+**Descrição em português (tradução da Steam):** o `upload-config.json` tem só o inglês, que é o idioma padrão; os envios do uploader não mexem na tradução. O português fica em `publishing/description-pt-BR.txt` e é enviado como tradução "Português (Brasil)" pela ferramenta `tools/SteamWorkshopTranslate` na raiz do workspace (a página "Editar título e descrição" da Steam está quebrada: salvar dá "Esse item não existe"). Com a Steam aberta, na raiz `C:\dev\core-keeper-mod`:
+```powershell
+dotnet run --project tools/SteamWorkshopTranslate -- 3852471551 brazilian "Chest Keeper - Alcance de Criação e Guardar Rápido" core-keeper-crafting-range/publishing/description-pt-BR.txt
+```
+Ao mudar a descrição em inglês, atualize também o `description-pt-BR.txt` e rode o comando de novo.
+
 ## mod.io
 https://mod.io/g/corekeeper/m/add
 

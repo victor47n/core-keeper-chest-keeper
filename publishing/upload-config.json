@@ -1,0 +1,16 @@
+{
+    "AppId": 1621690,
+    "FileId": 0,
+    "ContentPath": "mod",
+    "PreviewPath": "publishing/cover.jpg",
+    "Title": "Chest Keeper - Crafting & Quick Stack Range",
+    "Description": "Crafting stations take materials from chests further away, and the quick stack key (Q) reaches further too. Build one big storage room and craft from anywhere near it.\n\n[h2]Features[/h2]\n[list]\n[*][b]Crafting range:[/b] stations use chests up to 25 tiles away (game: 10), configurable from 10 to 100.\n[*][b]Smarter chest choice:[/b] the game only uses the 20 closest chests, whatever they hold. Chest Keeper looks at every chest in range and uses the ones holding materials for the station's recipes first, so a chest with the missing material is never skipped because closer chests filled the list.\n[*][b]See which chests are used:[/b] while a crafting station's menu is open, a small gem appears over each chest it uses. Gold = holds materials for this station.\n[*][b]Quick stack (Q):[/b] reaches chests up to 25 tiles away, with the game's own flying-item animation. Same rules as the game: only into chests that already hold that item, locked slots stay, only what fits.\n[*]Works for crafting, cooking (recipe book), the upgrade forge, repairing and reinforcing.\n[*]Settings in the game: [i]Options > Interface > Chest Keeper[/i].\n[/list]\n\n[h2]Who needs the mod[/h2]\n[list]\n[*][b]The host or dedicated server[/b] needs it: crafting and quick stack happen there, with the host's settings.\n[*][b]Players who join[/b] should install it too, so their crafting menus show the materials in far chests. Without it, crafting still works with the host's range, but their menus only count chests within 10 tiles.\n[/list]\n\n[h2]Configuration[/h2]\nUse [i]Options > Interface > Chest Keeper[/i] in the game. The same settings are files in [i]mods/ChestKeeper/[/i] in your Core Keeper save folder, one per setting ([i]cfg-<setting>.json[/i], edit [i]\"value\"[/i]):\n[list]\n[*][i]radiusInTiles[/i] (default 25): crafting range in tiles.\n[*][i]maxChests[/i] (default 100): how many chests a station can use.\n[*][i]quickStackRadiusInTiles[/i] (default 25): Q range in tiles.\n[*][i]quickStackMaxChests[/i] (default 200): how many chests Q can use.\n[*][i]highlightChests[/i] (default true): markers over the chests in use.\n[*][i]debugLogging[/i] (default false): details in Player.log.\n[/list]\nThe game only simulates the area around players: chests far from everyone may not count, whatever the range.\n\n[h2]How it is made[/h2]\nScript-only: no Harmony, no AssetBundle, Burst stays on. The game compiles the mod when it loads, and the mod calls the game's own public crafting and inventory code with a bigger chest list.\n\n[h2]Compatibility[/h2]\n[list]\n[*]Do not use together with other crafting range mods (Extended Chest Range & Quick Stack, Higher Crafting distance, Extended Crafting Range, CraftingRangePlus).\n[*]After a game update, check that the mod lists the new version before reporting issues.\n[/list]",
+    "Visibility": "Private",
+    "Tags": [
+        "Script",
+        "Quality of Life",
+        "1.3.1"
+    ],
+    "AdditionalImages": [],
+    "YouTubeVideos": []
+}

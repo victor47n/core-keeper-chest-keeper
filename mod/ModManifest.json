@@ -1,0 +1,22 @@
+{
+    "guid": "6d477bb064cd45dc95532723a368d43a",
+    "name": "ChestKeeper",
+    "version": "1.2",
+    "displayName": "Chest Keeper",
+    "skipSafetyChecks": false,
+    "disableScripts": false,
+    "accessesExtraAssemblies": true,
+    "disableHarmonyPatching": true,
+    "requiredOn": 0,
+    "files": [
+        {
+            "path": "Scripts/ModOptionsMenu.cs",
+            "guid": "a3e9b30c87414be58da62810835b3802"
+        },
+        {
+            "path": "Scripts/CraftingRangeMod.cs",
+            "guid": "44393a706ceb4c05a22f506cb0bcd2a4"
+        }
+    ],
+    "dependencies": []
+}

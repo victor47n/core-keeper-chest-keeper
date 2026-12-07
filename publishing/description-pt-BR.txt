@@ -1,38 +1,38 @@
-As estações de criação pegam materiais de baús mais longe, e a tecla de guardar rápido (Q) também alcança mais longe. Monte um grande depósito e crie itens de qualquer lugar perto dele.
+Monte um depósito grande e crie itens de qualquer lugar perto dele. As bancadas passam a usar materiais de baús mais distantes, e a tecla Q também guarda itens em baús mais longe.
 
-[h2]Recursos[/h2]
+[h2]O que o mod faz[/h2]
 [list]
-[*][b]Alcance de criação:[/b] as estações usam baús a até 25 blocos (no jogo: 10), configurável de 10 a 100.
-[*][b]Escolha de baús mais esperta:[/b] o jogo só usa os 20 baús mais próximos, não importa o que tenham dentro. O Chest Keeper olha todos os baús no alcance e usa primeiro os que têm materiais das receitas da estação, então um baú com o material que falta nunca fica de fora porque baús mais perto encheram a lista.
-[*][b]Veja quais baús são usados:[/b] com o menu de uma estação aberto, uma pequena gema aparece sobre cada baú que ela usa. Dourada = tem materiais para esta estação.
-[*][b]Guardar rápido (Q):[/b] alcança baús a até 25 blocos, com a animação de item voando do próprio jogo. Mesmas regras do jogo: só guarda em baús que já têm aquele item, espaços travados ficam, só o que couber.
-[*]Funciona ao criar itens, cozinhar (livro de receitas), na forja de aprimoramento, ao consertar e ao reforçar.
-[*]Configurações no jogo: [i]Opções > Interface > Chest Keeper[/i].
+[*][b]Bancadas alcançam mais longe:[/b] no jogo normal, uma bancada só pega materiais de baús a até 10 blocos. Com o mod, ela alcança 25 blocos, e você pode ajustar entre 10 e 100.
+[*][b]Os baús certos primeiro:[/b] o jogo usa só os 20 baús mais próximos, mesmo que estejam vazios. O mod procura em todos os baús ao alcance e dá prioridade aos que têm materiais das receitas daquela bancada. Assim, o baú com o material que falta não fica de fora.
+[*][b]Veja quais baús estão sendo usados:[/b] com o menu da bancada aberto, aparece uma gema pequena em cima de cada baú usado. Gema dourada: o baú tem materiais para essa bancada.
+[*][b]Tecla Q mais longe:[/b] guarda seus itens em baús a até 25 blocos, com a mesma animação dos itens voando. As regras continuam as do jogo: o item só vai para baús que já têm esse item, espaços travados ficam no inventário e só vai o que couber.
+[*]Vale para criar itens, cozinhar (livro de receitas), aprimorar na forja, consertar e reforçar.
+[*]Para configurar dentro do jogo: [i]Opções > Interface > Chest Keeper[/i].
 [/list]
 
-[h2]Quem precisa do mod[/h2]
+[h2]Quem precisa instalar[/h2]
 [list]
-[*][b]O host ou servidor dedicado[/b] precisa: a criação e o guardar rápido acontecem nele, com as configurações do host.
-[*][b]Quem entra no mundo[/b] também deve instalar, para os menus de criação mostrarem os materiais dos baús longe. Sem o mod, a criação funciona com o alcance do host, mas os menus só contam baús a até 10 blocos.
+[*][b]Quem hospeda o mundo (ou o servidor dedicado) precisa ter o mod.[/b] É no computador de quem hospeda que o jogo cria os itens e guarda as coisas nos baús, então vale a configuração dessa pessoa.
+[*][b]Quem entra no mundo de outra pessoa também deve instalar.[/b] Sem o mod, a criação funciona normalmente com o alcance de quem hospeda, mas o menu da bancada só mostra os materiais dos baús a até 10 blocos.
 [/list]
 
 [h2]Configuração[/h2]
-Use [i]Opções > Interface > Chest Keeper[/i] no jogo. As mesmas configurações ficam em arquivos em [i]mods/ChestKeeper/[/i], na pasta de saves do Core Keeper, um por configuração ([i]cfg-<configuração>.json[/i], edite [i]"value"[/i]):
+O jeito mais fácil é pelo jogo, em [i]Opções > Interface > Chest Keeper[/i]. Se preferir, cada opção também é um arquivo na pasta [i]mods/ChestKeeper/[/i], dentro da pasta de saves do Core Keeper ([i]cfg-<opção>.json[/i]; altere o campo [i]"value"[/i]):
 [list]
-[*][i]radiusInTiles[/i] (padrão 25): alcance de criação em blocos.
-[*][i]maxChests[/i] (padrão 100): quantos baús uma estação pode usar.
-[*][i]quickStackRadiusInTiles[/i] (padrão 25): alcance do Q em blocos.
-[*][i]quickStackMaxChests[/i] (padrão 200): quantos baús o Q pode usar.
-[*][i]highlightChests[/i] (padrão true): marcadores sobre os baús em uso.
-[*][i]debugLogging[/i] (padrão false): detalhes no Player.log.
+[*][i]radiusInTiles[/i] (padrão 25): até quantos blocos a bancada procura baús.
+[*][i]maxChests[/i] (padrão 100): quantos baús uma bancada pode usar.
+[*][i]quickStackRadiusInTiles[/i] (padrão 25): até quantos blocos a tecla Q procura baús.
+[*][i]quickStackMaxChests[/i] (padrão 200): quantos baús a tecla Q pode usar.
+[*][i]highlightChests[/i] (padrão true): mostra as gemas em cima dos baús usados.
+[*][i]debugLogging[/i] (padrão false): grava detalhes no Player.log, para investigar problemas.
 [/list]
-O jogo só simula a área perto dos jogadores: baús longe de todos podem não contar, seja qual for o alcance.
+Atenção: o jogo só mantém ativa a área perto dos jogadores. Baús muito longe de todo mundo podem não ser usados, mesmo dentro do alcance.
 
-[h2]Como é feito[/h2]
-Só scripts: sem Harmony, sem AssetBundle, e o Burst continua ligado. O jogo compila o mod ao carregar, e o mod chama o código público de criação e inventário do próprio jogo com uma lista maior de baús. Código-fonte (MIT): https://github.com/victor47n/core-keeper-chest-keeper
+[h2]Como foi feito[/h2]
+O mod é só código (scripts): não usa Harmony nem AssetBundle, e o Burst continua ligado. Ele usa as funções do próprio jogo para criar itens e guardar nos baús, só que com uma lista maior de baús. Código-fonte (licença MIT): https://github.com/victor47n/core-keeper-chest-keeper
 
 [h2]Compatibilidade[/h2]
 [list]
-[*]Não use junto com outros mods de alcance de criação (Extended Chest Range & Quick Stack, Higher Crafting distance, Extended Crafting Range, CraftingRangePlus).
-[*]Depois de uma atualização do jogo, confira se o mod lista a nova versão antes de relatar problemas.
+[*]Não use junto com outros mods que aumentam o alcance das bancadas (Extended Chest Range & Quick Stack, Higher Crafting distance, Extended Crafting Range, CraftingRangePlus).
+[*]Depois de uma atualização do jogo, confira se o mod já foi atualizado para a nova versão antes de relatar um problema.
 [/list]

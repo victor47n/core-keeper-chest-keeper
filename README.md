@@ -15,6 +15,8 @@ Os menus mostram as receitas e as quantidades com o alcance novo, e o craft usa 
 A tecla **Q** (guardar nos baús próximos) também alcança mais longe, com a mesma animação dos itens voando até o baú.
 Os baús a até 10 blocos são tratados pelo próprio jogo. Os mais distantes recebem o que sobrou logo depois.
 
+- **Código:** https://github.com/victor47n/core-keeper-chest-keeper
+
 Sem Harmony e sem desligar o Burst. O mod roda um sistema próprio logo antes do sistema de inventário do jogo e
 executa os crafts da fila com a lista de baús ampliada, chamando as mesmas funções públicas que o jogo usa.
 
